@@ -16,7 +16,7 @@ header{
     justify-content:space-between;
     align-items:center;
     padding:20px 60px;
-    background:#222;
+    background:#04045e;
 }
 
 header h1{
@@ -47,7 +47,7 @@ button{
     padding:10px 20px;
     border:none;
     background:#0077ff;
-    color:white;
+    color:rgb(222, 229, 249);
     border-radius:5px;
     cursor:pointer;
 }
@@ -63,9 +63,20 @@ button:hover{
 }
 
 footer{
-    background:#222;
+    background:#0f045d;
     color:white;
     text-align:center;
     padding:20px;
     margin-top:40px;
+}
+html[data-theme="dark"] body {
+    background-color: #b6a3eb;
+    color: white;
+}
+
+html[data-theme="dark"] header,
+html[data-theme="dark"] section,
+html[data-theme="dark"] footer {
+    background-color: #0c0226;
+    color: white;
 }
